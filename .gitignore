@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+auth.json
+oauth_creds.json
+*.local.json
+*.bak
+*.bak-*
